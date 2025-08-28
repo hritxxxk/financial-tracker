@@ -1,0 +1,49 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Test files
+test/
+test.dart
+main_test.dart
+main_new.dart
+main_minimal.dart
+minimal_main.dart
+
+# Build artifacts
+/build/
+
+# Virtual environments
+venv/
+
+# Server files
+mcp_server/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# WealthStats specific files
+LATEST_PROGRESS.txt
+WealthStats.txt
+wealthstats.iml

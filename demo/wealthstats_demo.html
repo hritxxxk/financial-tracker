@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WealthStats - Statistical Financial Analytics</title>
+    <style>
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .header {
+            background-color: #2196F3;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 1rem;
+            padding: 1rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+        .feature {
+            text-align: center;
+            padding: 1rem;
+        }
+        .feature-icon {
+            font-size: 2rem;
+            color: #2196F3;
+            margin-bottom: 0.5rem;
+        }
+        .button {
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+            display: inline-block;
+            text-align: center;
+        }
+        .button:hover {
+            background-color: #1976D2;
+        }
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>WealthStats</h1>
+        <p>Advanced Financial Analytics Platform</p>
+    </div>
+    
+    <div class="container">
+        <div class="card">
+            <h2>Statistical Financial Analytics</h2>
+            <p>WealthStats is a comprehensive personal finance management application with advanced statistical analytics and AI-powered insights.</p>
+        </div>
+        
+        <div class="grid">
+            <div class="card feature">
+                <div class="feature-icon">📊</div>
+                <h3>Monte Carlo Simulations</h3>
+                <p>Run 10,000+ simulations to predict potential investment outcomes and assess risk</p>
+            </div>
+            
+            <div class="card feature">
+                <div class="feature-icon">📈</div>
+                <h3>Portfolio Optimization</h3>
+                <p>Use Modern Portfolio Theory to find the optimal asset allocation for your risk profile</p>
+            </div>
+            
+            <div class="card feature">
+                <div class="feature-icon">🛡️</div>
+                <h3>Risk Analysis</h3>
+                <p>Calculate Value at Risk (VaR), Sharpe Ratio, and other key risk metrics</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>Key Features</h2>
+            <ul>
+                <li>Advanced Statistical Analytics</li>
+                <li>AI-Powered Insights</li>
+                <li>Financial Tracking</li>
+                <li>Predictive Modeling</li>
+                <li>Risk Management</li>
+                <li>Portfolio Analysis</li>
+            </ul>
+        </div>
+        
+        <div style="text-align: center; margin: 2rem 0;">
+            <button class="button" onclick="showInfo()">Learn More About Statistical Features</button>
+        </div>
+        
+        <div id="info" class="card" style="display: none;">
+            <h3>Statistical Methods Implemented</h3>
+            <p>WealthStats incorporates sophisticated statistical tools:</p>
+            <ul>
+                <li><strong>Monte Carlo Simulations</strong>: Geometric Brownian Motion for stock price modeling</li>
+                <li><strong>Modern Portfolio Theory</strong>: Mean-Variance Optimization and Efficient Frontier</li>
+                <li><strong>Risk Metrics</strong>: Value at Risk (VaR), Sharpe Ratio, Maximum Drawdown</li>
+                <li><strong>Time Series Analysis</strong>: ARIMA forecasting models</li>
+                <li><strong>Anomaly Detection</strong>: Z-Score analysis for outlier detection</li>
+                <li><strong>Financial Calculations</strong>: CAGR, NPV, IRR, SIP projections</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>WealthStats - Advanced Financial Analytics Platform</p>
+        <p>Note: This is a demonstration of the app concept. To run the full Flutter application, you would need to set up the Flutter environment properly.</p>
+    </div>
+
+    <script>
+        function showInfo() {
+            const info = document.getElementById('info');
+            if (info.style.display === 'none') {
+                info.style.display = 'block';
+            } else {
+                info.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
