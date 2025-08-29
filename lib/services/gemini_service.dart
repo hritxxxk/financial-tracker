@@ -3,7 +3,7 @@ import 'package:google_generative_ai/google_generative_ai.dart';
 import 'package:wealthstats/models/advice.dart';
 
 class GeminiService {
-  static const String _apiKey = 'AIzaSyCHu0a7R2u7rjCo0xwU51DAGjcxlpnYmnM'; 
+  static const String _apiKey = 'x'; 
   static final GenerativeModel _model = GenerativeModel(
     model: 'gemini-2.0-flash-001',
     apiKey: _apiKey,
